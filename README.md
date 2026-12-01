@@ -30,11 +30,10 @@ Calcul des moyennes pondérées selon la série et le trimestre, avec une offre 
   <img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css,tailwind,supabase,postgres,vercel,git,github" alt="Next.js, React, JavaScript, HTML, CSS, Tailwind, Supabase, PostgreSQL, Vercel, Git, GitHub, Python, Linux et Bash" />
 </p>
 
-<p>
-  <strong>En apprentissage :</strong>
-  <img src="https://api.iconify.design/simple-icons/python.svg?color=%2358a6ff" width="22" height="22" alt="Python" title="Python" />
-  <img src="https://api.iconify.design/simple-icons/linux.svg?color=%2358a6ff" width="22" height="22" alt="Linux" title="Linux" />
-  <img src="https://api.iconify.design/simple-icons/virtualbox.svg?color=%2358a6ff" width="22" height="22" alt="VirtualBox" title="VirtualBox — laboratoire de sécurité applicative" />
+<p align="center"><strong>En apprentissage</strong></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,linux&theme=dark" alt="Python et Linux" />&nbsp;
+  <img src="assets/virtualbox.svg" width="48" height="48" alt="VirtualBox" />
 </p>
 
 <h3><img src="https://api.iconify.design/lucide/chart-no-axes-column-increasing.svg?color=%2358a6ff" width="18" height="18" alt="" /> Activité GitHub</h3>
