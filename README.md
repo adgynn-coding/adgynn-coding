@@ -28,7 +28,7 @@ Calcul des moyennes pondérées selon la série et le trimestre, avec une offre 
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css,tailwind,supabase,postgres,vercel,git,github,cloudflare&theme=dark" alt="Next.js, React, JavaScript, HTML, CSS, Tailwind, Supabase, PostgreSQL, Vercel, Git, GitHub et Cloudflare" />&nbsp;
-  <img src="assets/neon.svg" width="40" height="40" alt="Neon" />
+  <img src="assets/neon.svg" width="48" height="48" alt="Neon" />
 </p>
 
 <p align="center"><strong>En apprentissage</strong></p>
