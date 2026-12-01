@@ -27,7 +27,8 @@ Calcul des moyennes pondérées selon la série et le trimestre, avec une offre 
 <h3><img src="https://api.iconify.design/lucide/cpu.svg?color=%2358a6ff" width="18" height="18" alt="" /> Technologies</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css,tailwind,supabase,postgres,vercel,git,github" alt="Next.js, React, JavaScript, HTML, CSS, Tailwind, Supabase, PostgreSQL, Vercel, Git, GitHub, Python, Linux et Bash" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css,tailwind,supabase,postgres,vercel,git,github,cloudflare&theme=dark" alt="Next.js, React, JavaScript, HTML, CSS, Tailwind, Supabase, PostgreSQL, Vercel, Git, GitHub et Cloudflare" />&nbsp;
+  <img src="assets/neon.svg" width="28" height="28" alt="Neon" />
 </p>
 
 <p align="center"><strong>En apprentissage</strong></p>
@@ -39,12 +40,12 @@ Calcul des moyennes pondérées selon la série et le trimestre, avec une offre 
 <h3><img src="https://api.iconify.design/lucide/chart-no-axes-column-increasing.svg?color=%2358a6ff" width="18" height="18" alt="" /> Activité GitHub</h3>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adgynn-coding&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3&icon_color=58a6ff&border_color=30363d&hide_border=true" alt="Statistiques GitHub" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adgynn-coding&theme=github_dark" alt="Statistiques GitHub" />
   <img height="165" src="https://streak-stats.demolab.com?user=adgynn-coding&theme=dark&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="Série de contributions GitHub" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adgynn-coding&bg_color=0d1117&color=e6edf3&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="Graphe d'activité GitHub" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adgynn-coding&theme=github_dark" alt="Graphe d'activité et contributions GitHub sur les 12 derniers mois" width="100%" />
 </div>
 
 <div align="center">
