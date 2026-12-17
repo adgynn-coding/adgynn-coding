@@ -16,13 +16,19 @@
 
 Basé en Côte d'Ivoire, je m'intéresse à l'architecture full-stack et à la sécurité applicative. Je développe **Noteo**, un SaaS scolaire en production.
 
-<h3><img src="https://api.iconify.design/lucide/rocket.svg?color=%2358a6ff" width="18" height="18" alt="" /> Projet à la une</h3>
+<h3><img src="https://api.iconify.design/lucide/rocket.svg?color=%2358a6ff" width="18" height="18" alt="" /> Projets à la une</h3>
 
 **[Noteo — application de suivi des moyennes scolaires](https://noteo-v1-7.vercel.app/login)**
 
 Calcul des moyennes pondérées selon la série et le trimestre, avec une offre gratuite et une formule Pro.
 
 `Next.js` · `React` · `Supabase / PostgreSQL` · `Google OAuth` · `Paystack` · `Vercel`
+
+**[Halden — application de suivi de prospection et relances](https://halden.adgynn.workers.dev/)**
+
+Gestion du funnel de prospects et file de relances hors-ligne (PWA), avec import/export CSV et rappels push.
+
+`Next.js` · `TypeScript` · `Neon / PostgreSQL` · `Better Auth` · `PWA / Web Push` · `Cloudflare Workers`
 
 <h3><img src="https://api.iconify.design/lucide/cpu.svg?color=%2358a6ff" width="18" height="18" alt="" /> Technologies</h3>
 
