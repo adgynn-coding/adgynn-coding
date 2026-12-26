@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Yann-Axel Adingra" width="100%" />
+  <img src="assets/banner.jpeg" alt="Yann-Axel Adingra" width="100%" />
 
   <h1>Yann-Axel Adingra</h1>
   <p><strong>Étudiant ingénieur à l'ENSIT Abidjan · Développeur Full-Stack</strong></p>
